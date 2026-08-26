@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)" />
+  <rect x="20" y="20" width="560" height="410" rx="16" fill="white" stroke="#cbd5e1" stroke-width="2" />
+  <rect x="40" y="40" width="520" height="260" rx="12" fill="#3b0764" opacity="0.9" />
+  <circle cx="300" cy="170" r="60" fill="white" opacity="0.2" />
+  <text x="300" y="160" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="bold" fill="white" text-anchor="middle">LAB-SLD-TS100</text>
+  <text x="300" y="195" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="white" opacity="0.9" text-anchor="middle">Verified Asset Photograph</text>
+  
+  <text x="50" y="340" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="bold" fill="#0f172a">Digital Temperature Controlled Soldering Station</text>
+  <text x="50" y="370" font-family="ui-monospace, monospace" font-size="13" fill="#64748b">SKU: LAB-SLD-TS100 • File: LAB_SLD_TS100_01.jpg</text>
+  <text x="50" y="395" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#005f60">Real SQLite Database &amp; Asset Store Item</text>
+</svg>

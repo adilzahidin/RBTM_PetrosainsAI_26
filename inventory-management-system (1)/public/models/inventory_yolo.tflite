@@ -1,0 +1,5 @@
+# Placeholder YOLO TFLite Model File
+# ------------------------------------------------------------
+# Replace this file with your custom trained YOLO .tflite model
+# when exported from your training pipeline (e.g. YOLOv8 / YOLOv5).
+# Target name: inventory_yolo.tflite

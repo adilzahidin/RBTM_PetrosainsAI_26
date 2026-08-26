@@ -1,0 +1,6 @@
+{
+  "name": "AI Inventory Management System",
+  "description": "Real-time YOLO TFLite object detection, webcam scanner, image processing, inventory reconciliation, tracking and audit system.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
